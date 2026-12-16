@@ -373,6 +373,14 @@
   required-material-1: /installation/generic-x86-64/#method-2-writing-home-assistant-os-with-balenaetcher
   write-the-image-to-your-boot-medium: /installation/generic-x86-64/#method-2-writing-home-assistant-os-with-balenaetcher
   start-up-your-generic-x86-64: /installation/generic-x86-64/#starting-up-your-mini-pc
+"/installation/macos/":
+  install-home-assistant-operating-system: /installation/macos/#installing-the-home-assistant-operating-system-with-the-home-assistant-installer
+  download-the-appropriate-image: /installation/macos/#setting-up-home-assistant-os-in-utm
+  download-and-decompress-the-appropriate-image: /installation/macos/#setting-up-home-assistant-os-in-utm
+  create-and-configure-the-virtual-machine: /installation/macos/#setting-up-home-assistant-os-in-utm
+  create-the-virtual-machine: /installation/macos/#setting-up-home-assistant-os-in-utm
+  configure-network: /installation/macos/#virtual-machine-settings
+  start-up-your-virtual-machine: /installation/macos/#accessing-home-assistant
 "/installation/linux/":
   no-access-to-the-frontend: /installation/linux/#symptom-home-assistant-doesnt-open-on-other-devices
 # Blog post headings renamed from Home Assistant Cloud to Home Assistant Link.
